@@ -310,6 +310,6 @@ honeypot-to-detection/
 - [Azure Network Security Groups](https://learn.microsoft.com/azure/virtual-network/network-security-groups-overview)
 
 ---
-**Author:** Febia K Cerillo · [LinkedIn](ADD-YOUR-LINKEDIN-URL)
+**Author:** Febia K Cerillo · [LinkedIn](https://www.linkedin.com/in/febiacerillo/)
 
 *This project was run in an isolated lab for defensive research and learning.*
