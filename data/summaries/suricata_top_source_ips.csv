@@ -1,0 +1,11 @@
+source_ip,events,note
+172.16.0.4,1864295,honeypot's own private IP (its replies to attackers) - excluded from IOCs
+168.63.129.16,162693,Azure platform/WireServer IP - excluded from IOCs
+45.192.110.247,99826,
+45.15.41.230,94941,
+103.231.58.10,83007,
+195.246.41.197,79505,
+199.127.62.98,64651,
+105.98.141.35,46162,
+106.75.86.153,38974,also top Cowrie attacker
+47.95.200.67,38406,

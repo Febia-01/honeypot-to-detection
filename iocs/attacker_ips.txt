@@ -1,0 +1,27 @@
+# Attacker source IPs observed by the honeypot (30 Oct - 02 Nov 2026)
+# Source: T-Pot Cowrie + Suricata + Attack Map top-10 panels
+# Excluded: 172.16.0.4 (honeypot itself), 168.63.129.16 (Azure platform)
+# These IPs attacked an internet-exposed honeypot. Verify on AbuseIPDB / VirusTotal before blocking.
+106.75.86.153
+77.239.124.152
+77.239.124.144
+109.160.32.119
+109.160.32.145
+109.160.32.148
+109.160.32.167
+109.160.32.169
+109.160.32.177
+109.160.32.180
+176.120.22.61
+176.120.22.92
+176.120.22.97
+176.120.22.110
+82.165.34.39
+185.8.104.235
+45.192.110.247
+45.15.41.230
+103.231.58.10
+195.246.41.197
+199.127.62.98
+105.98.141.35
+47.95.200.67
