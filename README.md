@@ -6,7 +6,10 @@
 
 ### 🎥 Live attack map (screen recording)
 
-<!-- VIDEO PLACEHOLDER: when editing this file on GitHub, delete this comment and drag docs/media/attack-map-demo.mp4 here -->
+
+
+https://github.com/user-attachments/assets/04479924-97ef-4fd9-b6fd-52334478e470
+
 
 *If the video doesn't play, [download it here](docs/media/attack-map-demo.mp4).*
 
